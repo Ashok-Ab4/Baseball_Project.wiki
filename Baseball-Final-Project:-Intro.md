@@ -10,7 +10,7 @@ Baseball is a bat-and-ball game played between two opposing teams who take turns
 Baseball.sql is a comprehensive MLB dataset pulled from the MLB database. It has every detail possible of games that took place between 2007 and 2012.
 
 ### Dependent variable and project goals: 
-The dependent variable chosen for this project is the probability of the home team winning. 
+The dependent variable chosen for this project is the home team winning. 
 
 To calculate this, there are about 32 sub-tables within the database, with comprehensive statistics on Batting, pitching and other stats that are derived from the main inning table. 
 
