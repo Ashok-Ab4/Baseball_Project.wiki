@@ -13,7 +13,7 @@ All of these calculations were based off of the Rolling Average Tables. The Roll
 | [Slugging Percentage](https://en.wikipedia.org/wiki/Slugging_average) | measure of the productivity of a hitter.  |
 | [On Base Percentage](https://en.wikipedia.org/wiki/On-base_percentage) |  measures how frequently a batter reaches base. |
 | [On Base Plus Slugging](https://en.wikipedia.org/wiki/On-base_plus_slugging) | sum of a player's on-base percentage and slugging percentage |
-| ground ball to fly ratio] | ground balls allowed divided by fly balls allowed |          
+| ground ball to fly ratio | ground balls allowed divided by fly balls allowed |          
 | [Plate Appearance per strikeout](https://en.wikipedia.org/wiki/Plate_appearances_per_strikeout) | represents a ratio of the number of times a batter strikes out to their plate appearance |
 | [Walk to Strikeout Ratio](https://en.wikipedia.org/wiki/Walk-to-strikeout_ratio) | number of strikeouts divided by number of base on balls |
 | [Gross Production Average](https://en.wikipedia.org/wiki/Gross_Production_Average) | 1.8 times on-base percentage plus slugging percentage, divided by four |
@@ -21,3 +21,11 @@ All of these calculations were based off of the Rolling Average Tables. The Roll
 | [Times On Bases](https://en.wikipedia.org/wiki/Times_on_base) | times reaching base as a result of hits, walks, and hit-by-pitches |
 | [Stolen Base percentage](https://en.wikipedia.org/wiki/Stolen_base_percentage) | the percentage of bases stolen successfully |
 | Home and Away Streak | The home and away teams streaks coming into the game |
+
+Each of these stats were calculated for both the home and away teams, bringing the number of predictors up to 40. 
+
+Since an ML classification model would do little to derive the relationship between the home and away variables, it was decided to only consider the difference and ratio between the home and away variables. 
+
+These features were then all put together in the final output table, before it was exported to python for the feature analyses.
+
+[Next: Feature Analysis](https://github.com/Ashok-Ab4/BDA696MLENG/wiki/Baseball:-Feature-Analysis)
