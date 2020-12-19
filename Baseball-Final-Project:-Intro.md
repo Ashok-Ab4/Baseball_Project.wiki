@@ -7,7 +7,7 @@ Baseball is a bat-and-ball game played between two opposing teams who take turns
 ![baseball](https://user-images.githubusercontent.com/55112763/102697887-6a704100-425f-11eb-9e74-78f4bb4934fd.jpg)
 
 ### On the Project
-Baseball.sql is a comprehensive MLB dataset pulled from the MLB database. It has every detail possible of games that took place between 2007 and 2012.
+[Baseball.sql](https://teaching.mrsharky.com/data/baseball.sql.tar.gz) is a comprehensive MLB dataset pulled from the MLB database. It has every detail possible of games that took place between 2007 and 2012.
 
 ### Dependent variable and project goals: 
 The dependent variable chosen for this project is the home team winning. 
