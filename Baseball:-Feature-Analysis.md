@@ -15,5 +15,13 @@ Some of the plots
 ##Response predictor relationships:
  Response vs Predictor relationship plotted based on the type of response and the type of the predictor. Usually signifies any specific kind of relationship or pattern between the two.
 
-One clear example of that is seen here with the feature HT_streak and the response.
+One clear example of that is seen here with the feature HT_streak and the response. When the streak is between 0 and -5 the home team generally loses, and when the streak is between 0 and 5 the home team generally wins. These are the kind of relationships that are made clear using these plots.
 ![newplot (3)](https://user-images.githubusercontent.com/55112763/102700387-e922a980-4272-11eb-9ea2-e9e73f81da2e.png)
+
+Unfortunately in this case, none of the other relationships stand out or are indicative of any underlying relationship.
+
+##Correlation Matrix
+ These are to see which of the predictors are highly correlated so that they can be removed before the training begins.
+
+![newplot](https://user-images.githubusercontent.com/55112763/102700458-81209300-4273-11eb-9453-b6ba99496911.png)
+
