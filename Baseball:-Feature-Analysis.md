@@ -16,3 +16,4 @@ Some of the plots
  Response vs Predictor relationship plotted based on the type of response and the type of the predictor. Usually signifies any specific kind of relationship or pattern between the two.
 
 One clear example of that is seen here with the feature HT_streak and the response.
+![newplot (3)](https://user-images.githubusercontent.com/55112763/102700387-e922a980-4272-11eb-9ea2-e9e73f81da2e.png)
