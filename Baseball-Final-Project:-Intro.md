@@ -16,10 +16,10 @@ To calculate this, there are about 32 sub-tables within the database, with compr
 
 ### Project Breakdown: 
 Essentially, the project was broken down into 4 distinct part:
-. Data Preparation
-. Feature Engineering
-. Feature Analysis 
-. Model Building and Deployment
+- Data Preparation
+- Feature Engineering
+- Feature Analysis 
+- Model Building and Deployment
 
 We will explore each stage in detail.
 
