@@ -4,5 +4,20 @@ All of these calculations were based off of the Rolling Average Tables. The Roll
 
 | Feature       | Meaning       |              
 | ------------- | ------------- | 
-| Rolling Batting Average  | Content Cell  |              
-| Content Cell  | Content Cell  |              
+| Rolling Batting Average  | Ratio of Hits to at Bats  |              
+| [Pythagorean Expectation](https://en.wikipedia.org/wiki/Pythagorean_expectation)   | Estimate of the percentage of wins a team should have had based on runs scored and allowed  |    
+| Batting average on balls in play |  |
+| Total Bases|  |
+| Extra Base Hits|  | 
+| Total Average |  |
+| Slugging Percentage |  |
+| On Base Percentage |  |
+| On Base Plus Slugging |  |
+| Plate Appearance per strikeout |  |
+| Walk to Strikeout Ratio |  |
+| Gross Production Average |  |
+| At Bats per Home Run |  |
+| Times On Bases |  |
+| Stolen Base percentage |  |
+| Home and Away Streak |  |
+| ground ball to fly ratio |  |          
