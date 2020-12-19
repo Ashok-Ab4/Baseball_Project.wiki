@@ -18,3 +18,11 @@ After fitting the model, these were the performance metrics for the said models:
 | SVM | 0.530692 | 0.265346 | 0.500000 |0.346701 | 0.500000 |
 |ADABoost| 0.530692 | 0.519421 | 0.512928 | 0.476827 | 0.512928 |
 |Logistic Regression | 0.529018 | 0.264952 | 0.498423 | 0.345985 | 0.498423 |
+
+![newplot (7)](https://user-images.githubusercontent.com/55112763/102700800-9a770e80-4276-11eb-989a-980a3c7349fc.png)
+
+Not good signs as the accuracy and the ROC curves show. Lot of potential for improvement on this particular iteration of the project. 
+
+We will discuss conclusions and areas of improvement in the final section.
+
+[Next: Conclusion](https://github.com/Ashok-Ab4/BDA696MLENG/wiki/Conclusion-and-Scope)
