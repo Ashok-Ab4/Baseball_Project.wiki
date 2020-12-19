@@ -14,3 +14,7 @@ After fitting the model, these were the performance metrics for the said models:
 
 | Model | Accuracy | Precision | Recall | F-Score | AUC |
 | ------ | ------- | --------- | -------- | ------ | ---- |
+| RF | 0.523438	| 0.519479 | 0.519159 |	0.518471 | 0.519159 |
+| SVM | 0.530692 | 0.265346 | 0.500000 |0.346701 | 0.500000 |
+|ADABoost| 0.530692 | 0.519421 | 0.512928 | 0.476827 | 0.512928 |
+|Logistic Regression | 0.529018 | 0.264952 | 0.498423 | 0.345985 | 0.498423 |
