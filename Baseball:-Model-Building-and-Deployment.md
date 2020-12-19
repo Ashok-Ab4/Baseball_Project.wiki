@@ -13,3 +13,4 @@ The models trained were:
 After fitting the model, these were the performance metrics for the said models:
 
 | Model | Accuracy | Precision | Recall | F-Score | AUC |
+| ------ | ------- | --------- | -------- | ------ | ---- |
