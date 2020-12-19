@@ -22,6 +22,7 @@ After fitting the model, these were the performance metrics for the said models:
 ![newplot (7)](https://user-images.githubusercontent.com/55112763/102700800-9a770e80-4276-11eb-989a-980a3c7349fc.png)
 
 Not good signs as the accuracy and the ROC curves show. Lot of potential for improvement on this particular iteration of the project. 
+Despite the bad results, the ensemble models (RF, ADABoost) showed far more balanced and consistent results compared to the SVM And logistic regression models which were acceptable on the accuracy but showed wide variations in the precision and recall metrics. 
 
 We will discuss conclusions and areas of improvement in the final section.
 
